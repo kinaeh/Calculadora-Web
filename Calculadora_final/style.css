@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+body{
+    background-color: #000000ff;
+    font-family: 'Press Start 2P', cursive;
+}
+h1{
+    color:azure;
+    margin: 40px;
+}
+.calculadora {
+    background-color: #dda8bfff;
+    width: 380px;
+    height: 750px;
+    padding: 30px;
+    border-radius: 50px;
+    display: flex; /*para decidir como se acomodaran los "hijos" del contenedor*/
+    flex-direction: column; /*orden vertical*/
+    gap: 15px; /*espacio entre hijos*/
+    align-items: center;
+    margin: 50px auto;
+}
+
+.pantalla {
+    background-color: #99E1F4;
+    width: 90%; /*poner % para que ancho se base en el padre (calculadora)*/
+    height: 120px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 15px;
+    padding-right: 20px;
+    font-size: 20px;
+    margin-top:35px;
+    border: 2px solid #000;
+    overflow: hidden; /*para que no se salgan los numeros*/
+}
+
+/* todos los botones */
+button {
+    font-family: 'Press Start 2P', cursive;
+    background-color: white;
+    border: 2px solid #000;
+    border-radius: 10px;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.2s; /*retraso para cambios*/
+}
+
+button:active {
+    transform: scale(0.95); /* presionado */
+}
+
+.btn_clear{
+    margin-top: 6px;
+    width: 100%;
+    height: 10%;
+}
+
+/* grid de los numeros */
+.grid_botones {
+    margin-top: 6px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+    /*"para distribuir las columnas del grid repetir tomar 3 veces 1 parte (fraction) del espacio"*/
+    width: 100%;
+    height: 35%;
+}
+
+.cero {
+    grid-column: span 3; /* distribucion de columnas:"abarcar 3" */
+}
+
+.operadores {
+    margin-top: 6px;
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* repartir columnas tipo: 2-1 (=), aun asi solo son 2 */
+    gap: 20px;
+    width: 100%;
+}
+
+.grid_operadores {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /*que cada lado tome una fraction, dividir otra vez*/
+    height: 150%; /*que todo el grid tenga la misma altura que el =*/
+}
+
+.igual {
+    height: 150%;
+}

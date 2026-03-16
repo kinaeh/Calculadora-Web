@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi calculadora</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <br>
+    <h1>Calculadora</h1>
+    <!-- la tag div se usa para crear contenedores y agrupar elementos en bloques: -->
+    <div class="calculadora">
+        <div class="pantalla"></div> <!--Los divs tmb los puedes utilizar para crear recuadros ya-->
+        <button class="btn_clear">CE</button><!-- este no necesita ser un div, pq boton no tiene que contener nada, ya esta -->
+        <div class="grid_botones"> <!-- grid por que va a ser como al estilo tabla-->
+            <button>9</button><button>8</button><button>7</button>
+            <button>6</button><button>5</button><button>4</button>
+            <button>3</button><button>2</button><button>1</button>
+            <button class="cero">0</button> <!--class porq sera el unico diferente -->
+        </div>
+        <div class="operadores">
+            <div class="grid_operadores">
+                <button>+</button><button>-</button>
+                <button>x</button><button>÷</button>
+            </div>
+            <button class="igual">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
